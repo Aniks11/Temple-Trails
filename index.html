@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temple Trails — Discover India's Sacred Temples</title>
+
+  <!-- Google Fonts: Playfair Display for headings, Lato for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Lato:wght@300;400;700&family=Noto+Serif+Devanagari:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-symbol">🛕</span>
+      <span class="brand-text">Temple Trails</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#hidden-gems">Hidden Gems</a></li>
+      <li><a href="#explore">Explore</a></li>
+      <li><a href="#quiz">Quiz</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <!-- Hamburger for mobile -->
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero" id="home">
+    <!-- Decorative mandala patterns in background (pure CSS) -->
+    <div class="hero-bg-pattern"></div>
+
+    <div class="hero-content">
+      <p class="hero-tagline">A Social Action Project</p>
+      <h1 class="hero-title">
+        Discover India's<br />
+        <em>Sacred Temples</em>
+      </h1>
+      <p class="hero-subtitle">
+        From towering gopurams to jungle-hidden shrines — explore the spiritual
+        heritage that shaped a civilization. Every stone here has a story.
+      </p>
+      <div class="hero-buttons">
+        <a href="#explore" class="btn btn-primary">Start Exploring</a>
+        <a href="#hidden-gems" class="btn btn-outline">Hidden Gems ✨</a>
+      </div>
+
+      <!-- Floating stat badges -->
+      <div class="hero-stats">
+        <div class="stat-badge">
+          <span class="stat-num">15</span>
+          <span class="stat-label">Temples Profiled</span>
+        </div>
+        <div class="stat-badge">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Indian Cities</span>
+        </div>
+        <div class="stat-badge">
+          <span class="stat-num">30</span>
+          <span class="stat-label">Quiz Questions</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===================== TEMPLE OF THE DAY ===================== -->
+  <section class="totd-section" id="temple-of-day">
+    <div class="container">
+      <div class="totd-card" id="totd-card">
+        <!-- Filled dynamically by script.js -->
+        <div class="totd-label">🌅 Temple of the Day</div>
+        <div class="totd-inner" id="totd-inner">
+          <div class="totd-img-wrap">
+            <img id="totd-img" src="" alt="Temple of the Day" />
+          </div>
+          <div class="totd-info">
+            <h2 id="totd-name">Loading…</h2>
+            <p class="totd-location" id="totd-location"></p>
+            <p class="totd-desc" id="totd-desc"></p>
+            <p class="totd-feature" id="totd-feature"></p>
+            <button class="btn btn-primary" id="totd-explore-btn">Explore More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HIDDEN GEMS ===================== -->
+  <section class="hidden-gems" id="hidden-gems">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">✨ Off the Beaten Path</span>
+        <h2 class="section-title">Hidden Gems of India</h2>
+        <p class="section-subtitle">
+          These lesser-known temples hold as much spiritual and architectural
+          significance as their famous counterparts — but far fewer footprints.
+        </p>
+      </div>
+      <!-- Cards injected by JS -->
+      <div class="cards-grid" id="hidden-gems-grid"></div>
+    </div>
+  </section>
+
+  <!-- ===================== CITY EXPLORER ===================== -->
+  <section class="city-explorer" id="explore">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🗺️ Explore by City</span>
+        <h2 class="section-title">Find Temples Near You</h2>
+        <p class="section-subtitle">
+          Select a city below to discover temples in and around that region.
+        </p>
+      </div>
+
+      <div class="city-select-wrap">
+        <label for="city-dropdown" class="city-select-label">Choose a city:</label>
+        <select id="city-dropdown" class="city-dropdown">
+          <option value="">— Select a City —</option>
+        </select>
+      </div>
+
+      <!-- Result section (hidden until a city is picked) -->
+      <div id="city-result" class="city-result hidden">
+        <h3 class="city-result-title" id="city-result-title"></h3>
+        <div class="cards-grid" id="city-cards-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ALL TEMPLES ===================== -->
+  <section class="all-temples" id="all-temples">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🛕 Full Collection</span>
+        <h2 class="section-title">All Temples</h2>
+        <p class="section-subtitle">Browse our complete collection of profiled temples.</p>
+      </div>
+      <div class="cards-grid" id="all-temples-grid"></div>
+    </div>
+  </section>
+
+  <!-- ===================== QUIZ SECTION ===================== -->
+  <section class="quiz-section" id="quiz">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag">🧠 Test Your Knowledge</span>
+        <h2 class="section-title">Daily Temple Quiz</h2>
+        <p class="section-subtitle">
+          5 fresh questions every day. How well do you know India's sacred
+          heritage?
+        </p>
+      </div>
+
+      <!-- Quiz start screen -->
+      <div class="quiz-box" id="quiz-start">
+        <div class="quiz-icon">🪔</div>
+        <h3>Ready to be quizzed?</h3>
+        <p>5 random questions on Indian temples, history, and architecture.</p>
+        <button class="btn btn-primary" id="start-quiz-btn">Start Quiz</button>
+      </div>
+
+      <!-- Quiz question screen (hidden by default) -->
+      <div class="quiz-box hidden" id="quiz-play">
+        <div class="quiz-progress">
+          <span id="quiz-q-count">Question 1 of 5</span>
+          <div class="quiz-progress-bar">
+            <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+          </div>
+        </div>
+        <p class="quiz-question" id="quiz-question">Loading question…</p>
+        <div class="quiz-options" id="quiz-options"></div>
+        <button class="btn btn-primary hidden" id="quiz-next-btn">Next →</button>
+      </div>
+
+      <!-- Quiz result screen (hidden by default) -->
+      <div class="quiz-box hidden" id="quiz-result">
+        <div class="quiz-icon" id="quiz-result-emoji">🎉</div>
+        <h3 id="quiz-score-text">You scored 4 / 5!</h3>
+        <p id="quiz-motivation">Excellent! You truly love Indian heritage.</p>
+        <div id="quiz-answers-review"></div>
+        <button class="btn btn-outline" id="quiz-retry-btn">Try Again 🔄</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-tag">🙏 About This Project</span>
+          <h2 class="section-title">Why Temple Trails?</h2>
+          <p>
+            <strong>Temple Trails</strong> is a
+            Social Action Project created by a student in Grade 10 to raise
+            awareness about India's incredible — and often forgotten — temple
+            heritage.
+          </p>
+          <p>
+            India has over <strong>2 million temples</strong>, yet only a handful
+            are widely known. This project shines a light on the lesser-visited
+            gems: ancient shrines carved into cliffs, jungle-hidden sanctuaries,
+            and coastal temples battered by waves for centuries.
+          </p>
+          <p>
+            The goal is simple: <em>to make temple discovery fun, educational, and
+            accessible</em> — especially for young people who may not know what
+            wonders lie in their own backyard.
+          </p>
+        </div>
+        <div class="about-visual">
+          <div class="about-card-stack">
+            <div class="about-fact-card">
+              <span class="fact-emoji">🏛️</span>
+              <strong>2 Million+</strong>
+              <span>Temples in India</span>
+            </div>
+            <div class="about-fact-card accent">
+              <span class="fact-emoji">📿</span>
+              <strong>5,000+ Years</strong>
+              <span>of Temple Architecture</span>
+            </div>
+            <div class="about-fact-card">
+              <span class="fact-emoji">🗿</span>
+              <strong>3 Major Styles</strong>
+              <span>Nagara, Dravida, Vesara</span>
+            </div>
+            <div class="about-fact-card accent">
+              <span class="fact-emoji">🌿</span>
+              <strong>Hundreds</strong>
+              <span>Unknown to Most Indians</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span>🛕 Temple Trails</span>
+        <p>A Social Action Project — Grade 10</p>
+      </div>
+      <p class="footer-note">
+        All temple data is for educational purposes. Images linked from
+        Wikimedia Commons &amp; Unsplash.
+      </p>
+      <p class="footer-copy">Made for India's Heritage · 2025</p>
+    </div>
+  </footer>
+
+  <!-- ===================== TEMPLE DETAIL MODAL ===================== -->
+  <div class="modal-overlay hidden" id="modal-overlay">
+    <div class="modal" id="temple-modal">
+      <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
+      <div class="modal-img-wrap">
+        <img id="modal-img" src="" alt="" />
+        <span class="modal-badge" id="modal-badge">Hidden Gem</span>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-name"></h2>
+        <p class="modal-location" id="modal-location"></p>
+        <p class="modal-desc" id="modal-desc"></p>
+
+        <div class="modal-meta-grid">
+          <div class="modal-meta-item">
+            <span class="meta-icon">⭐</span>
+            <div>
+              <strong>Unique Feature</strong>
+              <p id="modal-feature"></p>
+            </div>
+          </div>
+          <div class="modal-meta-item">
+            <span class="meta-icon">💰</span>
+            <div>
+              <strong>Estimated Travel Cost</strong>
+              <p id="modal-cost"></p>
+            </div>
+          </div>
+          <div class="modal-meta-item">
+            <span class="meta-icon">📅</span>
+            <div>
+              <strong>Best Time to Visit</strong>
+              <p id="modal-time"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- YouTube video embed area -->
+        <div class="modal-video-wrap" id="modal-video-wrap">
+          <h4>🎬 Watch: Virtual Tour</h4>
+          <div id="modal-video-container"></div>
+        </div>
+
+        <!-- Share button -->
+        <button class="btn btn-outline share-btn" id="modal-share-btn">
+          🔗 Share this Temple
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification for share -->
+  <div class="toast hidden" id="toast">Link copied to clipboard! 🔗</div>
+
+  <!-- Main script -->
+  <script src="script.js"></script>
+</body>
+</html>
