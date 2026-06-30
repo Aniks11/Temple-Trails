@@ -20,7 +20,7 @@ const temples = [
     uniqueFeature: "The 80-tonne capstone (shikhara) at the top was placed without any modern machinery — ancient engineers used a ramp over 6 km long!",
     travelCost: "₹500–₹2,000 per person including trains from Chennai",
     bestTime: "October to March (cool and pleasant)",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Thanjavur_Brihadeeswarar_Temple_Nov_2013.jpg/1280px-Thanjavur_Brihadeeswarar_Temple_Nov_2013.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg/1920px-Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg",
     videoId: "wg7-ZMJN6pE",
   },
   {
@@ -34,7 +34,7 @@ const temples = [
     uniqueFeature: "One of the 70 pillars does not touch the ground — you can pass a piece of cloth underneath it! Engineers have never fully explained how it stays in place.",
     travelCost: "₹300–₹1,200 per person from Bangalore (3 hrs by road)",
     bestTime: "November to February",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Veerabhadra_temple_at_lepakshi.jpg/1280px-Veerabhadra_temple_at_lepakshi.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Aerial_view_of_the_main_temple_complex.jpg/250px-Aerial_view_of_the_main_temple_complex.jpg",
     videoId: null,
   },
   {
@@ -48,7 +48,7 @@ const temples = [
     uniqueFeature: "The Hall of a Thousand Pillars is actually 985 pillars, each elaborately carved. When tapped, different pillars produce different musical notes.",
     travelCost: "₹500–₹2,500 per person",
     bestTime: "October to March; Meenakshi Thirukalyanam festival in April-May",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Meenakshi_amman_temple_in_morning.jpg/1280px-Meenakshi_amman_temple_in_morning.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Meenakshi_Amman_West_Tower.jpg/250px-Meenakshi_Amman_West_Tower.jpg",
     videoId: "h0PEmhN1bEI",
   },
   {
@@ -62,7 +62,7 @@ const temples = [
     uniqueFeature: "'Unakoti' literally means 'one less than a crore'. The massive 30-foot Shiva head carved from a single rock face is breathtaking and rarely photographed.",
     travelCost: "₹800–₹3,500 per person (includes flight/train to Agartala + local taxi)",
     bestTime: "November to March; Unakoti Mela in April",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Unakoti_rock_carvings.jpg/1280px-Unakoti_rock_carvings.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Ganesha%2C_Unakoti_%28_%E0%A6%8A%E0%A6%A8%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF%29.JPG/250px-Ganesha%2C_Unakoti_%28_%E0%A6%8A%E0%A6%A8%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF%29.JPG",
     videoId: null,
   },
   {
@@ -76,7 +76,7 @@ const temples = [
     uniqueFeature: "The 12 pairs of wheels on the base are actual sundials. Each wheel has 8 spokes, and the shadow cast tells the time of day with stunning accuracy.",
     travelCost: "₹600–₹2,200 per person",
     bestTime: "November to February; Konark Dance Festival in December",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Konarka_Temple.jpg/1280px-Konarka_Temple.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Konark_Temple_Panorama2.jpg/1280px-Konark_Temple_Panorama2.jpg",
     videoId: "dJHFwLPxPsw",
   },
   {
@@ -90,7 +90,7 @@ const temples = [
     uniqueFeature: "Carved entirely from a single hill of sandstone, these shikhara-style temples are unique to the entire Himalayan region and were partly damaged by the 1905 Kangra earthquake.",
     travelCost: "₹1,200–₹4,000 per person from Delhi",
     bestTime: "April to June, September to November",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Masrur_temple.jpg/1280px-Masrur_temple.jpg",
+    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Masrur_rockcut_temple.jpg/250px-Masrur_rockcut_temple.jpg",
     videoId: null,
   },
   {
@@ -219,6 +219,218 @@ const temples = [
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Kailasa_Temple_%28Ellora%29.jpg/1280px-Kailasa_Temple_%28Ellora%29.jpg",
     videoId: "FD3q7L8CXHM",
   },
+  {
+  id: 16,
+  name: "Ramanathaswamy Temple",
+  city: "Rameswaram",
+  state: "Tamil Nadu",
+  famous: true,
+  description:
+    "One of the holiest shrines dedicated to Lord Shiva, Ramanathaswamy Temple is one of the twelve Jyotirlingas and an important part of the Char Dham pilgrimage. Built mainly by the Pandya dynasty, it is renowned for its magnificent corridors and sacred water tanks.",
+  uniqueFeature: "The temple has the world's longest corridor among Hindu temples, stretching over 1,200 metres with more than 1,200 beautifully carved pillars.",
+  travelCost: "₹800–₹3,000 per person",
+  bestTime: "October to April",
+  image: "",
+  videoId: "",
+},
+{
+  id: 17,
+  name: "Virupaksha Temple",
+  city: "Hampi",
+  state: "Karnataka",
+  famous: true,
+  description:
+    "Dedicated to Lord Shiva, Virupaksha Temple is one of the oldest functioning temples in India and predates the Vijayanagara Empire. It has remained an active place of worship for over 1,300 years.",
+  uniqueFeature: "Inside the temple, a small hole projects an inverted image of the main tower onto a wall, creating a natural pinhole camera effect.",
+  travelCost: "₹500–₹1,800 per person",
+  bestTime: "October to February",
+  image: "",
+  videoId: "",
+},
+{
+  id: 18,
+  name: "Chennakesava Temple",
+  city: "Belur",
+  state: "Karnataka",
+  famous: false,
+  description:
+    "Built in 1117 CE by King Vishnuvardhana of the Hoysala Empire, this temple is celebrated for its intricate soapstone carvings depicting scenes from the Ramayana, Mahabharata and Bhagavata Purana.",
+  uniqueFeature: "Every sculpture on the outer walls is unique, with no two carved figures exactly alike.",
+  travelCost: "₹600–₹2,000 per person",
+  bestTime: "October to March",
+  image: "",
+  videoId: "",
+},
+{
+  id: 19,
+  name: "Hoysaleswara Temple",
+  city: "Halebidu",
+  state: "Karnataka",
+  famous: false,
+  description:
+    "Constructed during the 12th century, the Hoysaleswara Temple is considered one of the greatest masterpieces of Hoysala architecture and is famous for its highly detailed stone carvings.",
+  uniqueFeature: "The temple walls contain thousands of detailed carvings depicting gods, animals, dancers and scenes from Hindu epics.",
+  travelCost: "₹600–₹2,000 per person",
+  bestTime: "October to March",
+  image: "",
+  videoId: "",
+},
+{
+  id: 20,
+  name: "Lingaraja Temple",
+  city: "Bhubaneswar",
+  state: "Odisha",
+  famous: true,
+  description:
+    "Dating back to the 11th century, Lingaraja Temple is the largest temple in Bhubaneswar and represents the pinnacle of Kalinga architecture. It is dedicated to Harihara, a combined form of Shiva and Vishnu.",
+  uniqueFeature: "Its 180-foot shikhara dominates the city's skyline and inspired the design of many later temples in Odisha.",
+  travelCost: "₹600–₹2,000 per person",
+  bestTime: "October to February",
+  image: "",
+  videoId: "",
+},
+{
+  id: 21,
+  name: "Jagannath Temple",
+  city: "Puri",
+  state: "Odisha",
+  famous: true,
+  description:
+    "One of India's Char Dham pilgrimage sites, Jagannath Temple is dedicated to Lord Jagannath, an incarnation of Vishnu. The temple is famous worldwide for the annual Rath Yatra festival.",
+  uniqueFeature: "The temple flag always appears to flutter opposite to the direction of the wind, a phenomenon that fascinates visitors.",
+  travelCost: "₹800–₹2,500 per person",
+  bestTime: "October to February or during Rath Yatra",
+  image: "",
+  videoId: "",
+},
+{
+  id: 22,
+  name: "Modhera Sun Temple",
+  city: "Modhera",
+  state: "Gujarat",
+  famous: false,
+  description:
+    "Built in the early 11th century by King Bhima I of the Solanki dynasty, the Modhera Sun Temple is dedicated to Surya, the Sun God, and is one of India's finest examples of temple architecture.",
+  uniqueFeature: "During the equinoxes, the first rays of the rising sun once illuminated the sanctum directly.",
+  travelCost: "₹500–₹1,800 per person",
+  bestTime: "October to March",
+  image: "",
+  videoId: "",
+},
+{
+  id: 23,
+  name: "Ranakpur Jain Temple",
+  city: "Ranakpur",
+  state: "Rajasthan",
+  famous: false,
+  description:
+    "Built during the 15th century, Ranakpur is one of the largest Jain temple complexes in India and is dedicated to Tirthankara Adinatha.",
+  uniqueFeature: "The temple contains 1,444 marble pillars, and no two pillars have the same design.",
+  travelCost: "₹800–₹2,500 per person",
+  bestTime: "October to March",
+  image: "",
+  videoId: "",
+},
+{
+  id: 24,
+  name: "Omkareshwar Temple",
+  city: "Omkareshwar",
+  state: "Madhya Pradesh",
+  famous: true,
+  description:
+    "Situated on an island shaped like the sacred 'Om' symbol in the Narmada River, Omkareshwar Temple is one of the twelve Jyotirlingas of Lord Shiva.",
+  uniqueFeature: "The entire island naturally resembles the Sanskrit symbol 'ॐ' when viewed from above.",
+  travelCost: "₹600–₹2,200 per person",
+  bestTime: "October to March",
+  image: "",
+  videoId: "",
+},
+{
+  id: 25,
+  name: "Bhojeshwar Temple",
+  city: "Bhojpur",
+  state: "Madhya Pradesh",
+  famous: false,
+  description:
+    "Built by the Paramara king Bhoja during the 11th century, Bhojeshwar Temple houses one of the largest Shiva lingas in India and remains unfinished.",
+  uniqueFeature: "The massive Shiva linga stands over 18 feet high and is carved from a single stone.",
+  travelCost: "₹500–₹1,500 per person",
+  bestTime: "October to March",
+  image: "",
+  videoId: "",
+},
+{
+  id: 26,
+  name: "Srikalahasteeswara Temple",
+  city: "Srikalahasti",
+  state: "Andhra Pradesh",
+  famous: true,
+  description:
+    "Dedicated to Lord Shiva, this temple is famous as the Vayu (wind) Lingam among the Pancha Bhoota temples representing the five elements.",
+  uniqueFeature: "A lamp inside the sanctum continuously flickers despite there being no visible source of wind.",
+  travelCost: "₹500–₹2,000 per person",
+  bestTime: "October to March",
+  image: "",
+  videoId: "",
+},
+{
+  id: 27,
+  name: "Jambukeswarar Temple",
+  city: "Tiruchirappalli",
+  state: "Tamil Nadu",
+  famous: false,
+  description:
+    "Built by the early Cholas over 1,800 years ago, this temple represents the element of water among the Pancha Bhoota Sthalams.",
+  uniqueFeature: "A natural underground spring constantly fills the sanctum with water throughout the year.",
+  travelCost: "₹500–₹2,000 per person",
+  bestTime: "October to March",
+  image: "",
+  videoId: "",
+},
+{
+  id: 28,
+  name: "Baijnath Temple",
+  city: "Baijnath",
+  state: "Himachal Pradesh",
+  famous: false,
+  description:
+    "Constructed in 1204 CE, this ancient Nagara-style temple is dedicated to Lord Shiva and is one of the finest examples of Himalayan temple architecture.",
+  uniqueFeature: "Legend says Ravana worshipped Lord Shiva at this very location to obtain divine blessings.",
+  travelCost: "₹800–₹2,500 per person",
+  bestTime: "March to June and September to November",
+  image: "",
+  videoId: "",
+},
+{
+  id: 29,
+  name: "Chausath Yogini Temple",
+  city: "Morena",
+  state: "Madhya Pradesh",
+  famous: false,
+  description:
+    "Dating back to the 11th century, this circular temple is dedicated to the sixty-four Yoginis and is one of the oldest surviving circular temples in India.",
+  uniqueFeature: "Its circular design is believed to have inspired parts of India's Parliament House.",
+  travelCost: "₹500–₹1,500 per person",
+  bestTime: "October to March",
+  image: "",
+  videoId: "",
+},
+{
+  id: 30,
+  name: "Chettikulangara Devi Temple",
+  city: "Mavelikkara",
+  state: "Kerala",
+  famous: false,
+  description:
+    "One of Kerala's most revered Bhagavati temples, Chettikulangara Devi Temple is renowned for its vibrant annual festivals and centuries-old traditions.",
+  uniqueFeature: "The temple's famous Kettukazhcha festival features gigantic, beautifully decorated wooden temple cars carried in procession.",
+  travelCost: "₹700–₹2,500 per person",
+  bestTime: "November to March",
+  image: "",
+  videoId: "",
+},
+
+
 ];
 
 
@@ -273,11 +485,6 @@ const quizQuestions = [
     question: "The Shore Temple at Mahabalipuram was built by which dynasty?",
     options: ["Chola", "Pallava", "Hoysala", "Rashtrakuta"],
     answer: "Pallava",
-  },
-  {
-    question: "'Devabhumi' (देवभूमि) means what in Sanskrit?",
-    options: ["Land of rivers", "Land of mountains", "Land of the Gods", "Sacred forest"],
-    answer: "Land of the Gods",
   },
   {
     question: "Which ancient empire built the Bhitargaon Brick Temple in Uttar Pradesh?",
@@ -868,5 +1075,5 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  console.log("🛕 Devabhumi loaded successfully. Happy exploring!");
+  console.log("🛕 Temple Trails loaded successfully. Happy exploring!");
 });
