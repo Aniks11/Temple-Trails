@@ -21,7 +21,6 @@ const temples = [
     travelCost: "₹500–₹2,000 per person including trains from Chennai",
     bestTime: "October to March (cool and pleasant)",
     image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg/1920px-Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg",
-    videoId: "wg7-ZMJN6pE",
   },
   {
     id: 2,
@@ -34,8 +33,7 @@ const temples = [
     uniqueFeature: "One of the 70 pillars does not touch the ground — you can pass a piece of cloth underneath it! Engineers have never fully explained how it stays in place.",
     travelCost: "₹300–₹1,200 per person from Bangalore (3 hrs by road)",
     bestTime: "November to February",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Aerial_view_of_the_main_temple_complex.jpg/250px-Aerial_view_of_the_main_temple_complex.jpg",
-    videoId: null,
+    image: "https://www.astroved.com/astropedia/assets/images/temples/Veerabhadra-Temple.jpg",
   },
   {
     id: 3,
@@ -48,8 +46,7 @@ const temples = [
     uniqueFeature: "The Hall of a Thousand Pillars is actually 985 pillars, each elaborately carved. When tapped, different pillars produce different musical notes.",
     travelCost: "₹500–₹2,500 per person",
     bestTime: "October to March; Meenakshi Thirukalyanam festival in April-May",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Meenakshi_Amman_West_Tower.jpg/250px-Meenakshi_Amman_West_Tower.jpg",
-    videoId: "h0PEmhN1bEI",
+    image: "https://media.assettype.com/outlooktraveller/2025-01-09/ssdg931q/shutterstock2482038465.jpg?w=1200&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0",
   },
   {
     id: 4,
@@ -62,8 +59,7 @@ const temples = [
     uniqueFeature: "'Unakoti' literally means 'one less than a crore'. The massive 30-foot Shiva head carved from a single rock face is breathtaking and rarely photographed.",
     travelCost: "₹800–₹3,500 per person (includes flight/train to Agartala + local taxi)",
     bestTime: "November to March; Unakoti Mela in April",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Ganesha%2C_Unakoti_%28_%E0%A6%8A%E0%A6%A8%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF%29.JPG/250px-Ganesha%2C_Unakoti_%28_%E0%A6%8A%E0%A6%A8%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF%29.JPG",
-    videoId: null,
+    image: "https://upload.wikimedia.org/wikipedia/commons/f/f0/Unakoti_3.jpg",
   },
   {
     id: 5,
@@ -76,8 +72,7 @@ const temples = [
     uniqueFeature: "The 12 pairs of wheels on the base are actual sundials. Each wheel has 8 spokes, and the shadow cast tells the time of day with stunning accuracy.",
     travelCost: "₹600–₹2,200 per person",
     bestTime: "November to February; Konark Dance Festival in December",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Konark_Temple_Panorama2.jpg/1280px-Konark_Temple_Panorama2.jpg",
-    videoId: "dJHFwLPxPsw",
+    image: "https://www.dailyartmagazine.com/wp-content/uploads/2024/06/Cover-Photo-768x464.jpg",
   },
   {
     id: 6,
@@ -90,8 +85,7 @@ const temples = [
     uniqueFeature: "Carved entirely from a single hill of sandstone, these shikhara-style temples are unique to the entire Himalayan region and were partly damaged by the 1905 Kangra earthquake.",
     travelCost: "₹1,200–₹4,000 per person from Delhi",
     bestTime: "April to June, September to November",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Masrur_rockcut_temple.jpg/250px-Masrur_rockcut_temple.jpg",
-    videoId: null,
+    image: "https://upload.wikimedia.org/wikipedia/commons/e/e6/Masrur_rockcut_temple.jpg",
   },
   {
     id: 7,
@@ -104,8 +98,7 @@ const temples = [
     uniqueFeature: "Each of the 56 musical pillars is made from a single stone and resonates with a different pitch — they together form a complete octave.",
     travelCost: "₹500–₹1,800 per person",
     bestTime: "October to February",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Stone_Chariot_Hampi.jpg/1280px-Stone_Chariot_Hampi.jpg",
-    videoId: "H8Y4lHa_ODE",
+    image: "https://s7ap1.scene7.com/is/image/incredibleindia/vittala-temple-hampi-karnataka-1-attr-hero?qlt=82&ts=1726721522125",
   },
   {
     id: 8,
@@ -118,8 +111,7 @@ const temples = [
     uniqueFeature: "Built entirely with terracotta bricks and stunning terracotta panels, this 1,500-year-old Gupta-era marvel is one of the earliest surviving Hindu shrines in North India.",
     travelCost: "₹300–₹1,000 per person from Kanpur",
     bestTime: "October to March",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Bhitargaon_temple_front.jpg/800px-Bhitargaon_temple_front.jpg",
-    videoId: null,
+    image: "https://lh3.googleusercontent.com/rclkrc58VQkr8faFiEqaOCKGb0D5amyRl50tV-0wWvWg-AbAhCicLNaPnem71BLy_93Fu-4JWJWgg2IoblYuuKnezBGuXRKh4sWkoh--j7IqF3QvLiG6lSjhqpujldcGKM9MuBFySlZFIhx6mLBEp4fYaz_CkBe9A6fFztL4gl6Qq5fTzoj30wkqw6v-42kI3JUOy7fgYMRml_rE2RKP54xS6Q3huaiXWA5HR1F6CzVyPnf6e3hZWofiHxTIiXYIJHQXaGNa04es-FgZ1tIVUlAdmgcjwzeS6PVC0MoAMoz2T1a0tqxLsu_JAdC6KJlRoR1zLCYB0doV5iYRswnMwnYZHanOYgry7UjhJtD0UGe2x3yn93exLxLlZAp8iahXVOKsRqQ5WBs3rlQRVKk1sl68m_C4Qm8flpEk81EDy41jrpL0cKh5u9tC-ra1iaAgfIOApbNdjxF4gDFDOVLp10TGOaMGpIJtyaLWGbzRPpjGcSpCiJsEeIx-o-zY_UDdK4sRe6ddXwvrIDivKNzJPVTbiQl3jyX48WAkjQ9a-lhW0TRMgkbqKUJcfxg_efFgFXF2UJPYcL2y3JABeKABbxXde-rlDbJWMo6IvLaUSmp_RSIruAT9ktAGuEPuvzVcW4okw8DktX87fAPzMVp2F0r5UYsDEUILrKD6sRWQ7GAxhlBHwyH8CiLhJCBY5vdq5jVIsdtNfje-jDC8js71tw9s7y0IIy6md0cQaQjfqWncdC7_QtV32JRohtU=w1299-h866-no?authuser=0",
   },
   {
     id: 9,
@@ -132,8 +124,7 @@ const temples = [
     uniqueFeature: "Local legend says six other temples once stood nearby, and their ruins were discovered underwater by divers after the 2004 tsunami receded to reveal ancient stonework.",
     travelCost: "₹400–₹1,500 per person from Chennai (2 hrs)",
     bestTime: "November to March",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Shore_temple_under_sky.jpg/1280px-Shore_temple_under_sky.jpg",
-    videoId: null,
+    image: "https://s7ap1.scene7.com/is/image/incredibleindia/1-shore-temple-mamallapuram-2-attr-hero?qlt=82&ts=1726654555333",
   },
   {
     id: 10,
@@ -146,8 +137,7 @@ const temples = [
     uniqueFeature: "The temple complex is surrounded by hundreds of tall stone monoliths (menhirs) — the largest collection of such megalithic structures in Asia.",
     travelCost: "₹1,500–₹5,000 per person (includes flight to Guwahati or Shillong + road)",
     bestTime: "October to April",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Nartiang_Monolith_1.jpg/800px-Nartiang_Monolith_1.jpg",
-    videoId: null,
+    image: "https://www.pilgrimpackages.com/upload/package/image-6NYXWE0P7L380KY4.jpg",
   },
   {
     id: 11,
@@ -160,8 +150,7 @@ const temples = [
     uniqueFeature: "The image of an 18-armed Nataraja (dancing Shiva) in Cave 1 is considered one of the finest depictions of Shiva in Indian art — each arm shows a different dance mudra.",
     travelCost: "₹500–₹1,800 per person from Hubli",
     bestTime: "October to March",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/BaCave1.JPG/1280px-BaCave1.JPG",
-    videoId: null,
+    image: "https://s7ap1.scene7.com/is/image/incredibleindia/cave-temples-badami-karnataka-1-attr-hero?qlt=82&ts=1726717547910",
   },
   {
     id: 12,
@@ -174,8 +163,7 @@ const temples = [
     uniqueFeature: "The temple survived the catastrophic 2013 Uttarakhand floods that wiped out entire villages — a massive boulder diverted the floodwaters away from it. Many believe it was a miracle.",
     travelCost: "₹3,000–₹10,000 per person (trekking + accommodation)",
     bestTime: "May to June, September to October (temple closed in winters)",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Kedarnath_Temple.jpg/1280px-Kedarnath_Temple.jpg",
-    videoId: "cNJBFRHxMlY",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZy2Q0uFah6gBq-Z7_HQUwUYc9r1-PLOX80QgXa8dAcd49KdGYEDHUJk0E&s=10",
   },
   {
     id: 13,
@@ -188,8 +176,7 @@ const temples = [
     uniqueFeature: "The temple's front mandapam (hall) is designed as a giant stone chariot with horses — but unlike Konark's chariot, these horses are carved to be pulling the temple as if in motion.",
     travelCost: "₹400–₹1,500 per person from Kumbakonam (just 3 km away)",
     bestTime: "October to February",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Airavatesvara_Temple%2C_Darasuram.jpg/1280px-Airavatesvara_Temple%2C_Darasuram.jpg",
-    videoId: null,
+    image: "https://s7ap1.scene7.com/is/image/incredibleindia/airavatesvara-temple-thanjavur-tamil-nadu-3-attr-hero?qlt=82&ts=1742170354031",
   },
   {
     id: 14,
@@ -202,8 +189,7 @@ const temples = [
     uniqueFeature: "Twice a day, the entire temple disappears under the sea during high tide — an extraordinary natural phenomenon that devotees believe is Shiva being offered a bath by the ocean itself.",
     travelCost: "₹400–₹1,200 per person from Vadodara",
     bestTime: "October to March; plan visit around low tide timings",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Stambheshwar_Mahadev.jpg/800px-Stambheshwar_Mahadev.jpg",
-    videoId: null,
+    image: "https://temple.yatradham.org/public/Product/temple/temple_RW2aYPQq_202507161640550.webp",
   },
   {
     id: 15,
@@ -216,8 +202,7 @@ const temples = [
     uniqueFeature: "This entire temple — multi-storeyed, with detailed sculptures of gods, elephants, and galleries — was carved from one single rock, from the top down. It has never been 'built'; it was only removed.",
     travelCost: "₹600–₹2,500 per person from Aurangabad",
     bestTime: "November to March",
-    image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Kailasa_Temple_%28Ellora%29.jpg/1280px-Kailasa_Temple_%28Ellora%29.jpg",
-    videoId: "FD3q7L8CXHM",
+    image: "https://www.travassa.in/wp-content/uploads/2023/11/Kailasa-2.webp",
   },
   {
   id: 16,
@@ -230,8 +215,7 @@ const temples = [
   uniqueFeature: "The temple has the world's longest corridor among Hindu temples, stretching over 1,200 metres with more than 1,200 beautifully carved pillars.",
   travelCost: "₹800–₹3,000 per person",
   bestTime: "October to April",
-  image: "",
-  videoId: "",
+  image: "https://www.daiwikhotels.com/wp-content/uploads/2024/07/newone.jpg",
 },
 {
   id: 17,
@@ -244,8 +228,7 @@ const temples = [
   uniqueFeature: "Inside the temple, a small hole projects an inverted image of the main tower onto a wall, creating a natural pinhole camera effect.",
   travelCost: "₹500–₹1,800 per person",
   bestTime: "October to February",
-  image: "",
-  videoId: "",
+  image: "https://cdn.britannica.com/36/250236-050-96BFE0EE/Virupaksha-Temple-Hampi-Karnataka-India.jpg",
 },
 {
   id: 18,
@@ -258,8 +241,7 @@ const temples = [
   uniqueFeature: "Every sculpture on the outer walls is unique, with no two carved figures exactly alike.",
   travelCost: "₹600–₹2,000 per person",
   bestTime: "October to March",
-  image: "",
-  videoId: "",
+  image: "https://upload.wikimedia.org/wikipedia/commons/0/0a/The_Courtyard_of_Chennakesava_Temple_-_Belur.jpg",
 },
 {
   id: 19,
@@ -272,8 +254,7 @@ const temples = [
   uniqueFeature: "The temple walls contain thousands of detailed carvings depicting gods, animals, dancers and scenes from Hindu epics.",
   travelCost: "₹600–₹2,000 per person",
   bestTime: "October to March",
-  image: "",
-  videoId: "",
+  image: "https://tripandtales.com/wp-content/uploads/2025/07/Hoysaleswara-Temple.jpg",
 },
 {
   id: 20,
@@ -286,8 +267,7 @@ const temples = [
   uniqueFeature: "Its 180-foot shikhara dominates the city's skyline and inspired the design of many later temples in Odisha.",
   travelCost: "₹600–₹2,000 per person",
   bestTime: "October to February",
-  image: "",
-  videoId: "",
+  image: "https://s7ap1.scene7.com/is/image/incredibleindia/lingaraj-temple-bhubaneshwar-odisha-2-attr-hero?qlt=82&ts=1742165154990",
 },
 {
   id: 21,
@@ -300,8 +280,7 @@ const temples = [
   uniqueFeature: "The temple flag always appears to flutter opposite to the direction of the wind, a phenomenon that fascinates visitors.",
   travelCost: "₹800–₹2,500 per person",
   bestTime: "October to February or during Rath Yatra",
-  image: "",
-  videoId: "",
+  image: "https://upload.wikimedia.org/wikipedia/commons/b/b7/Shri_Jagannath_temple.jpg",
 },
 {
   id: 22,
@@ -314,8 +293,7 @@ const temples = [
   uniqueFeature: "During the equinoxes, the first rays of the rising sun once illuminated the sanctum directly.",
   travelCost: "₹500–₹1,800 per person",
   bestTime: "October to March",
-  image: "",
-  videoId: "",
+  image: "https://assets.architecturaldigest.in/photos/659561d70b94c63c3301b5ba/16:9/w_2560%2Cc_limit/22%252010%252013%2520ILDL%2520MODHERA%2520SUN%2520TEMPLE%2520%25C2%25A9%2520NOUGHTS%2520AND%2520CROSSES%2520103_1.jpg",
 },
 {
   id: 23,
@@ -328,8 +306,7 @@ const temples = [
   uniqueFeature: "The temple contains 1,444 marble pillars, and no two pillars have the same design.",
   travelCost: "₹800–₹2,500 per person",
   bestTime: "October to March",
-  image: "",
-  videoId: "",
+  image: "https://upload.wikimedia.org/wikipedia/commons/8/86/Chaumukha_Jain_temple_at_Ranakpur_in_Aravalli_range_near_Udaipur_Rajasthan_India.jpg",
 },
 {
   id: 24,
@@ -342,8 +319,7 @@ const temples = [
   uniqueFeature: "The entire island naturally resembles the Sanskrit symbol 'ॐ' when viewed from above.",
   travelCost: "₹600–₹2,200 per person",
   bestTime: "October to March",
-  image: "",
-  videoId: "",
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Omkareswar_Jyotirlinga.jpg/1280px-Omkareswar_Jyotirlinga.jpg",
 },
 {
   id: 25,
@@ -356,8 +332,7 @@ const temples = [
   uniqueFeature: "The massive Shiva linga stands over 18 feet high and is carved from a single stone.",
   travelCost: "₹500–₹1,500 per person",
   bestTime: "October to March",
-  image: "",
-  videoId: "",
+  image: "https://s7ap1.scene7.com/is/image/incredibleindia/bhojeshwar-temple-bhopal-madhya-pradesh-1-attr-hero?qlt=82&ts=1742170612304",
 },
 {
   id: 26,
@@ -370,8 +345,7 @@ const temples = [
   uniqueFeature: "A lamp inside the sanctum continuously flickers despite there being no visible source of wind.",
   travelCost: "₹500–₹2,000 per person",
   bestTime: "October to March",
-  image: "",
-  videoId: "",
+  image: "https://s7ap1.scene7.com/is/image/incredibleindia/srikalahasti-temple-tirupati-andhra-pradesh-1-attr-hero?qlt=82&ts=1742150348493",
 },
 {
   id: 27,
@@ -384,8 +358,7 @@ const temples = [
   uniqueFeature: "A natural underground spring constantly fills the sanctum with water throughout the year.",
   travelCost: "₹500–₹2,000 per person",
   bestTime: "October to March",
-  image: "",
-  videoId: "",
+  image: "https://sriramtravel.com/wp-content/uploads/2023/01/jambukeswarar-temple-trichy-piller.webp",
 },
 {
   id: 28,
@@ -398,8 +371,7 @@ const temples = [
   uniqueFeature: "Legend says Ravana worshipped Lord Shiva at this very location to obtain divine blessings.",
   travelCost: "₹800–₹2,500 per person",
   bestTime: "March to June and September to November",
-  image: "",
-  videoId: "",
+  image: "https://upload.wikimedia.org/wikipedia/commons/7/79/Shiva_temple_baijnath_HP.jpg",
 },
 {
   id: 29,
@@ -412,8 +384,7 @@ const temples = [
   uniqueFeature: "Its circular design is believed to have inspired parts of India's Parliament House.",
   travelCost: "₹500–₹1,500 per person",
   bestTime: "October to March",
-  image: "",
-  videoId: "",
+  image: "https://kevinstandagephotography.wordpress.com/wp-content/uploads/2019/04/final-pano-crop.jpg",
 },
 {
   id: 30,
@@ -426,8 +397,7 @@ const temples = [
   uniqueFeature: "The temple's famous Kettukazhcha festival features gigantic, beautifully decorated wooden temple cars carried in procession.",
   travelCost: "₹700–₹2,500 per person",
   bestTime: "November to March",
-  image: "",
-  videoId: "",
+  image: "https://www.dtpcalappuzha.com/uploads/picture_gallery/gallery_images/chettikulangara-bhagavathy-20230524135051618722.webp",
 },
 
 
@@ -809,24 +779,7 @@ function openModal(templeId) {
   badge.textContent = temple.famous ? "✨ Famous Temple" : "💎 Hidden Gem";
   badge.className = `modal-badge ${temple.famous ? "famous" : ""}`;
 
-  // Set up YouTube video or show a note
-  const videoWrap = document.getElementById("modal-video-container");
-  if (temple.videoId) {
-    videoWrap.innerHTML = `
-      <iframe
-        src="${getYouTubeEmbedUrl(temple.videoId)}"
-        height="280"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen
-        title="Virtual tour of ${temple.name}"
-      ></iframe>
-    `;
-  } else {
-    videoWrap.innerHTML = `<p class="no-video-note">
-      No video available yet. Visit the temple in person for the best experience! 🙏
-    </p>`;
-  }
-
+  
   // Set up share button
   document.getElementById("modal-share-btn").onclick = () => {
     const shareText = `Check out ${temple.name} in ${temple.city}, ${temple.state}! 🛕 ${temple.uniqueFeature}`;
