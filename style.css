@@ -979,3 +979,22 @@ ul { list-style: none; }
   .modal-meta-grid { grid-template-columns: 1fr; }
   .quiz-box { padding: 1.5rem; }
 }
+.feedback-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #ff9800;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    z-index: 9999;
+}
+
+.feedback-button:hover {
+    background: #e68900;
+    transform: scale(1.08);
+}
